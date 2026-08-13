@@ -1,0 +1,15 @@
+{
+  "name": "docstash",
+  "displayName": "DocStash",
+  "version": "1.0.0",
+  "description": "The home for what your AI makes. The pages, reports, and apps your AI builds shouldn't be lost in a chat. Stash HTML, Markdown, PDF, Word, Excel, code, and live apps (React, Vue, Three.js, and more), and get a live, versioned, private webpage you can share in one click. Retrieve your documents and iterate on them from any AI agent you've connected, no matter which one first created them. Every edit becomes a new version at the same URL.",
+  "author": { "name": "DocStash", "email": "support@docstash.ai" },
+  "homepage": "https://docstash.ai",
+  "repository": "https://github.com/docstash/mcp-submissions",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["docstash", "mcp", "documents", "apps", "generation", "sharing", "publishing", "iterating"],
+  "category": "productivity",
+  "tags": ["mcp", "documents", "publishing"],
+  "mcpServers": "./mcp.json"
+}

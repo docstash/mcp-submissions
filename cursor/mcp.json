@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "docstash": {
+      "type": "http",
+      "url": "https://mcp.docstash.ai"
+    }
+  }
+}
